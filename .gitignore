@@ -1,0 +1,9 @@
+# 凭据，绝不入库
+scripts/secret.bin
+scripts/secret.txt
+
+# 运行日志，含运行路径与 PID
+scripts/unlock.log
+
+# 中间产物
+scripts/*.o
